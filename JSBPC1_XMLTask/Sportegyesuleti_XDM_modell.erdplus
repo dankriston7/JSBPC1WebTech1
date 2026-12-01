@@ -1,0 +1,882 @@
+{
+  "diagramType": 2,
+  "data": {
+    "nodes": [
+      {
+        "id": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1",
+        "type": "Table",
+        "position": {
+          "x": 1532.2201539747316,
+          "y": -174.55169809768196
+        },
+        "data": {
+          "label": "SPORTOLO",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "36377a52-d88e-49a2-8560-bf48f993fd81",
+              "name": "sportolo_id",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "a8a80fbd-5edc-4a51-a3ca-1fcd4d98493e",
+              "name": "vezeteknev",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "50"
+            },
+            {
+              "id": "ff2ee0a5-8fa2-478a-b64a-bd829df0ccae",
+              "name": "keresztnev",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "50"
+            },
+            {
+              "id": "819280be-d77a-455e-92af-8b4000e7e48e",
+              "name": "szuletesi_datum",
+              "type": "DATE",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "8846ec6f-01d8-48ac-b192-59bec2e4deda",
+              "name": "email",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "100"
+            },
+            {
+              "id": "46f4ae0f-fd1f-4b6d-b5b3-c8aafa57c670",
+              "name": "iranyitoszam",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "10"
+            },
+            {
+              "id": "99037605-4fd3-4c33-bc2d-00eb77ff03e1",
+              "name": "utca",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "100"
+            },
+            {
+              "id": "f73daa89-9f81-4b87-9e2d-31b81d86841f",
+              "name": "telepules",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "60"
+            },
+            {
+              "id": "5c25bec8-abb0-43ed-888a-a5ce40ab492e",
+              "name": "hazszam",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "15"
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 251
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "8406c693-e297-48af-b49e-cc7db20217cc",
+        "type": "Table",
+        "position": {
+          "x": 877.6291529313783,
+          "y": 372.527165074637
+        },
+        "data": {
+          "label": "EDZO",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "086d9b2e-24e0-482c-9c13-f6f95f10315f",
+              "name": "edzo_id",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "ea93312f-6d94-4f07-9590-7278c6e38033",
+              "name": "vezeteknev",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "50"
+            },
+            {
+              "id": "6ddd6427-803b-48a6-858c-af40deca28d2",
+              "name": "keresztnev",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "50"
+            },
+            {
+              "id": "95db7ec4-5ece-4124-bda0-c217299724ee",
+              "name": "email",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "100"
+            },
+            {
+              "id": "b67746e8-7079-4d60-ad11-fbdc875eeebc",
+              "name": "telefonszam",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "25"
+            },
+            {
+              "id": "1332f80b-b407-484f-bfa7-99efc6ffe1ce",
+              "name": "vegzettseg",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "100"
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 176
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "7c03efb4-273d-43c8-8682-bba487b84a26",
+        "type": "Table",
+        "position": {
+          "x": 1185.345666004302,
+          "y": 247.09542113422947
+        },
+        "data": {
+          "label": "CSAPAT",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "7e36bdcd-07bb-44ea-afd9-6aa3aa0cf1d0",
+              "name": "csapat_id",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "4d4480fa-6403-40eb-a806-ed718663d344",
+              "name": "csapat_neve",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "100"
+            },
+            {
+              "id": "0e4d7a63-9c63-4b31-93c3-4b3f7e99c936",
+              "name": "sportag",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "50"
+            },
+            {
+              "id": "01510eff-9435-4379-9d87-f256ae854fdc",
+              "name": "korosztaly",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "30"
+            },
+            {
+              "id": "a2fcdbf5-0318-4639-8613-5af7544371a9",
+              "name": "letrehozas_datuma",
+              "type": "DATE",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "d5f5c414-4111-4650-b035-b14704fb67a5",
+              "name": "fk_EDZO",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "95aad287-1460-47c6-b65c-de004437302a",
+                "sourceTableId": "8406c693-e297-48af-b49e-cc7db20217cc",
+                "columns": [
+                  {
+                    "id": "fk_086d9b2e-24e0-482c-9c13-f6f95f10315f",
+                    "name": "edzo_id",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false,
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 177
+        },
+        "selected": true,
+        "dragging": false
+      },
+      {
+        "id": "755b183c-6b31-4f8e-848e-16b84b123dc0",
+        "type": "Table",
+        "position": {
+          "x": 1184.5872335378333,
+          "y": 35.8431595083955
+        },
+        "data": {
+          "label": "EDZES",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "e5a80f6c-6293-415e-97f9-f6141608de2c",
+              "name": "edzes_id",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "020937ce-2e19-473f-afb5-433913e1da49",
+              "name": "edzes_datuma",
+              "type": "DATE",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "f2ae3a66-6aef-4930-b98e-4755928612ba",
+              "name": "kezdesi_ido",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "8"
+            },
+            {
+              "id": "16c59ea2-3b64-4efe-9cd9-dc94366c3833",
+              "name": "helyszin",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "100"
+            },
+            {
+              "id": "1f3a3c92-467d-4a52-97f1-ea68e91934cb",
+              "name": "edzes_tipusa",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "50"
+            },
+            {
+              "id": "1c0f6984-fe00-424f-95de-1ac8ebf3a0ca",
+              "name": "fk_CSAPAT",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "27685060-103e-46ba-a796-62b6ea528898",
+                "sourceTableId": "7c03efb4-273d-43c8-8682-bba487b84a26",
+                "columns": [
+                  {
+                    "id": "fk_7e36bdcd-07bb-44ea-afd9-6aa3aa0cf1d0",
+                    "name": "csapat_id",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 177
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "85677710-9b3b-4995-9681-640a5ef0700e",
+        "type": "Table",
+        "position": {
+          "x": 1532.8601291838268,
+          "y": 343.6490182034666
+        },
+        "data": {
+          "label": "VERSENY",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "cb72bd68-bba2-40ee-aeab-0b5110b3702f",
+              "name": "verseny_id",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "bbbb4953-ff56-4ddf-a3e7-a62cb47b1256",
+              "name": "verseny_neve",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "100"
+            },
+            {
+              "id": "54a988c0-542f-4bcf-8da6-fb0266193e2a",
+              "name": "sportag",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "50"
+            },
+            {
+              "id": "9d6f5340-e9a8-4a17-b97f-f8e496f6f98b",
+              "name": "verseny_datuma",
+              "type": "DATE",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "3d7d5acf-b5cd-4759-a921-bc7b79c53c4a",
+              "name": "helyszin",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "100"
+            },
+            {
+              "id": "ab5092da-cd06-44ae-8c33-6b08cdc2143a",
+              "name": "szervezo",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "100"
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 176
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "77ad50d9-3776-4083-ac63-6d6d4adde766",
+        "type": "Table",
+        "position": {
+          "x": 1837.5217296614728,
+          "y": -274.4388116649009
+        },
+        "data": {
+          "label": "TAGSAGI_KARTYA",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "b1021df7-345c-40b4-81c8-bc49a50c6619",
+              "name": "kartya_id",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false,
+              "isUnique": false
+            },
+            {
+              "id": "49c03f0e-55e1-4aa7-ab5b-9769cda25b06",
+              "name": "kibocsatas_datuma",
+              "type": "DATE",
+              "isPrimaryKey": false,
+              "isUnique": false
+            },
+            {
+              "id": "9bbae8b1-7440-42ca-acc1-002699d2f386",
+              "name": "lejarat_datuma",
+              "type": "DATE",
+              "isPrimaryKey": false,
+              "isUnique": false
+            },
+            {
+              "id": "e11c8ad8-0d32-4f7c-8d4c-90ba1b75d476",
+              "name": "statusz",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "20",
+              "isUnique": false
+            },
+            {
+              "id": "d7422983-2d36-460a-87f1-d7612cf940b5",
+              "name": "fk_SPORTOLO",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "74dd2b4f-fc65-4b9f-9f3c-418466efe861",
+                "sourceTableId": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1",
+                "columns": [
+                  {
+                    "id": "fk_36377a52-d88e-49a2-8560-bf48f993fd81",
+                    "name": "sportolo_id",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false,
+              "isUnique": true
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 152
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ddab1eda-66c9-427a-8f71-ce34722bc60d",
+        "type": "Table",
+        "position": {
+          "x": 1532.2451530988226,
+          "y": 96.7310395376748
+        },
+        "data": {
+          "label": "TAGSAG",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "86a83aec-6c6a-4041-ad07-e6d48e4b4f61",
+              "name": "belepes_datuma",
+              "type": "DATE",
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "ec5c6f9b-e675-40ee-b373-55299bab0507",
+              "name": "kilepes_datuma",
+              "type": "DATE",
+              "isPrimaryKey": false,
+              "isOptional": true
+            },
+            {
+              "id": "306ed2af-8b8b-4c01-93f9-565700a9a70c",
+              "name": "mezszam",
+              "type": "INT",
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "89f1ad10-790a-4e71-86b9-63327a93139e",
+              "name": "statusz",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "20",
+              "isOptional": false
+            },
+            {
+              "id": "e28fbd3e-1f26-413a-b519-3dc2fbb9ec24",
+              "name": "fk_SPORTOLO",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "c6f78b9a-5cd8-481b-b5f9-c6bcd2bdf214",
+                "sourceTableId": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1",
+                "columns": [
+                  {
+                    "id": "fk_36377a52-d88e-49a2-8560-bf48f993fd81",
+                    "name": "sportolo_id",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "5b062975-ed88-49fc-90c3-3bd12b29391d",
+              "name": "fk_CSAPAT",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "289560e0-f9e0-4d8c-943d-de440f4dd243",
+                "sourceTableId": "7c03efb4-273d-43c8-8682-bba487b84a26",
+                "columns": [
+                  {
+                    "id": "fk_7e36bdcd-07bb-44ea-afd9-6aa3aa0cf1d0",
+                    "name": "csapat_id",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "4bf724d3-e165-42af-b16e-a132e3b8384d",
+              "name": "csapattagsag_id",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 202
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "f78abebd-19fa-4031-afb7-1065363bf46b",
+        "type": "Table",
+        "position": {
+          "x": 1836.9777786616198,
+          "y": 111.22403603876958
+        },
+        "data": {
+          "label": "NEVEZES",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "2ec47a77-b697-49fe-ac6e-e7be28e9fcf0",
+              "name": "nevezes_datuma",
+              "type": "DATE",
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "768bb33a-4137-4e42-a325-a353dda023a1",
+              "name": "eredmeny",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "size": "100",
+              "isOptional": false
+            },
+            {
+              "id": "0dabe940-6190-4d9b-b475-92fe99830b63",
+              "name": "helyezes",
+              "type": "INT",
+              "isPrimaryKey": false,
+              "isOptional": true
+            },
+            {
+              "id": "8a14c050-4a99-4d05-82e1-cd2c2b418226",
+              "name": "fk_SPORTOLO",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "0244a767-6eea-4de0-a277-04ad90c41c57",
+                "sourceTableId": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1",
+                "columns": [
+                  {
+                    "id": "fk_36377a52-d88e-49a2-8560-bf48f993fd81",
+                    "name": "sportolo_id",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "8d6ac818-5424-4b0d-9e17-6458128a59e5",
+              "name": "fk_VERSENY",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "8fd913a2-aa0e-42ef-a98e-83fbe62a83e8",
+                "sourceTableId": "85677710-9b3b-4995-9681-640a5ef0700e",
+                "columns": [
+                  {
+                    "id": "fk_cb72bd68-bba2-40ee-aeab-0b5110b3702f",
+                    "name": "verseny_id",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "aaeca5a1-b886-4346-871f-987a3e320755",
+              "name": "nevezes_id",
+              "type": "INT",
+              "position": 0,
+              "isOptional": false,
+              "isPrimaryKey": true
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 177
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "f4033b98-b72f-41b5-bfc7-4e87828d781f",
+        "type": "Table",
+        "position": {
+          "x": 1227.9233050893426,
+          "y": -300.613051478571
+        },
+        "data": {
+          "label": "TELEFONSZAM",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "56975634-c4ad-4781-b538-bd933e4fc38f",
+              "name": "telefonszam",
+              "type": "VARCHAR(n)",
+              "isPrimaryKey": false,
+              "isOptional": false,
+              "size": "25"
+            },
+            {
+              "id": "5501ceb4-b722-4ca6-b8df-48a73d6f034e",
+              "name": "fk_SPORTOLO",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "2a58e1e1-6f53-458e-8b52-313e571e2c47",
+                "sourceTableId": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1",
+                "columns": [
+                  {
+                    "id": "fk_36377a52-d88e-49a2-8560-bf48f993fd81",
+                    "name": "sportolo_id",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "b5910238-6aa5-424d-9a43-48382d3d08ba",
+              "name": "telefonszam_id",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 102
+        },
+        "selected": false,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "8406c693-e297-48af-b49e-cc7db20217cc->7c03efb4-273d-43c8-8682-bba487b84a26_95aad287-1460-47c6-b65c-de004437302a",
+        "type": "Relational",
+        "source": "8406c693-e297-48af-b49e-cc7db20217cc",
+        "targetHandle": "foreign-key-handle-95aad287-1460-47c6-b65c-de004437302a",
+        "target": "7c03efb4-273d-43c8-8682-bba487b84a26",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "95aad287-1460-47c6-b65c-de004437302a",
+            "sourceTableId": "8406c693-e297-48af-b49e-cc7db20217cc",
+            "columns": [
+              {
+                "id": "fk_086d9b2e-24e0-482c-9c13-f6f95f10315f",
+                "name": "edzo_id",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "7c03efb4-273d-43c8-8682-bba487b84a26->755b183c-6b31-4f8e-848e-16b84b123dc0_27685060-103e-46ba-a796-62b6ea528898",
+        "type": "Relational",
+        "source": "7c03efb4-273d-43c8-8682-bba487b84a26",
+        "targetHandle": "foreign-key-handle-27685060-103e-46ba-a796-62b6ea528898",
+        "target": "755b183c-6b31-4f8e-848e-16b84b123dc0",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "27685060-103e-46ba-a796-62b6ea528898",
+            "sourceTableId": "7c03efb4-273d-43c8-8682-bba487b84a26",
+            "columns": [
+              {
+                "id": "fk_7e36bdcd-07bb-44ea-afd9-6aa3aa0cf1d0",
+                "name": "csapat_id",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1->77ad50d9-3776-4083-ac63-6d6d4adde766_74dd2b4f-fc65-4b9f-9f3c-418466efe861",
+        "type": "Relational",
+        "source": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1",
+        "targetHandle": "foreign-key-handle-74dd2b4f-fc65-4b9f-9f3c-418466efe861",
+        "target": "77ad50d9-3776-4083-ac63-6d6d4adde766",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "74dd2b4f-fc65-4b9f-9f3c-418466efe861",
+            "sourceTableId": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1",
+            "columns": [
+              {
+                "id": "fk_36377a52-d88e-49a2-8560-bf48f993fd81",
+                "name": "sportolo_id",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1->ddab1eda-66c9-427a-8f71-ce34722bc60d_c6f78b9a-5cd8-481b-b5f9-c6bcd2bdf214",
+        "type": "Relational",
+        "source": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1",
+        "targetHandle": "foreign-key-handle-c6f78b9a-5cd8-481b-b5f9-c6bcd2bdf214",
+        "target": "ddab1eda-66c9-427a-8f71-ce34722bc60d",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "c6f78b9a-5cd8-481b-b5f9-c6bcd2bdf214",
+            "sourceTableId": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1",
+            "columns": [
+              {
+                "id": "fk_36377a52-d88e-49a2-8560-bf48f993fd81",
+                "name": "sportolo_id",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "7c03efb4-273d-43c8-8682-bba487b84a26->ddab1eda-66c9-427a-8f71-ce34722bc60d_289560e0-f9e0-4d8c-943d-de440f4dd243",
+        "type": "Relational",
+        "source": "7c03efb4-273d-43c8-8682-bba487b84a26",
+        "targetHandle": "foreign-key-handle-289560e0-f9e0-4d8c-943d-de440f4dd243",
+        "target": "ddab1eda-66c9-427a-8f71-ce34722bc60d",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "289560e0-f9e0-4d8c-943d-de440f4dd243",
+            "sourceTableId": "7c03efb4-273d-43c8-8682-bba487b84a26",
+            "columns": [
+              {
+                "id": "fk_7e36bdcd-07bb-44ea-afd9-6aa3aa0cf1d0",
+                "name": "csapat_id",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1->f78abebd-19fa-4031-afb7-1065363bf46b_0244a767-6eea-4de0-a277-04ad90c41c57",
+        "type": "Relational",
+        "source": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1",
+        "targetHandle": "foreign-key-handle-0244a767-6eea-4de0-a277-04ad90c41c57",
+        "target": "f78abebd-19fa-4031-afb7-1065363bf46b",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "0244a767-6eea-4de0-a277-04ad90c41c57",
+            "sourceTableId": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1",
+            "columns": [
+              {
+                "id": "fk_36377a52-d88e-49a2-8560-bf48f993fd81",
+                "name": "sportolo_id",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "85677710-9b3b-4995-9681-640a5ef0700e->f78abebd-19fa-4031-afb7-1065363bf46b_8fd913a2-aa0e-42ef-a98e-83fbe62a83e8",
+        "type": "Relational",
+        "source": "85677710-9b3b-4995-9681-640a5ef0700e",
+        "targetHandle": "foreign-key-handle-8fd913a2-aa0e-42ef-a98e-83fbe62a83e8",
+        "target": "f78abebd-19fa-4031-afb7-1065363bf46b",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "8fd913a2-aa0e-42ef-a98e-83fbe62a83e8",
+            "sourceTableId": "85677710-9b3b-4995-9681-640a5ef0700e",
+            "columns": [
+              {
+                "id": "fk_cb72bd68-bba2-40ee-aeab-0b5110b3702f",
+                "name": "verseny_id",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1->f4033b98-b72f-41b5-bfc7-4e87828d781f_2a58e1e1-6f53-458e-8b52-313e571e2c47",
+        "type": "Relational",
+        "source": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1",
+        "targetHandle": "foreign-key-handle-2a58e1e1-6f53-458e-8b52-313e571e2c47",
+        "target": "f4033b98-b72f-41b5-bfc7-4e87828d781f",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "2a58e1e1-6f53-458e-8b52-313e571e2c47",
+            "sourceTableId": "dcc191eb-cf21-4dd0-bde8-6b84f88e2cf1",
+            "columns": [
+              {
+                "id": "fk_36377a52-d88e-49a2-8560-bf48f993fd81",
+                "name": "sportolo_id",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "viewport": {
+      "x": -529.2806306429148,
+      "y": 346.67333598874103,
+      "zoom": 0.5
+    }
+  },
+  "name": "Sportegyesuleti_XDM_modell",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 512713
+  },
+  "id": 758972,
+  "updatedAtTimestamp": 1796153546
+}

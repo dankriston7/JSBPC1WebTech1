@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sportegyesulet
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="JSBPC1_XMLSchema.xsd">
+
+    <!-- 1. SPORTOLOK -->
+    <sportolok>
+        <!-- Elso sportolo adatai -->
+        <sportolo>
+            <sportoloId>1</sportoloId>
+            <vezeteknev>Kovacs</vezeteknev>
+            <keresztnev>Anna</keresztnev>
+            <szuletesiDatum>2005-04-12</szuletesiDatum>
+            <email>anna@example.com</email>
+            <iranyitoszam>3525</iranyitoszam>
+            <telepules>Miskolc</telepules>
+            <utca>Petofi utca</utca>
+            <hazszam>12</hazszam>
+        </sportolo>
+
+        <!-- Masodik sportolo adatai -->
+        <sportolo>
+            <sportoloId>2</sportoloId>
+            <vezeteknev>Nagy</vezeteknev>
+            <keresztnev>Peter</keresztnev>
+            <szuletesiDatum>2004-08-20</szuletesiDatum>
+            <email>peter@example.com</email>
+            <iranyitoszam>3530</iranyitoszam>
+            <telepules>Miskolc</telepules>
+            <utca>Fo utca</utca>
+            <hazszam>8</hazszam>
+        </sportolo>
+    </sportolok>
+
+    <!-- 2. TELEFONSZAMOK -->
+    <telefonszamok>
+        <!-- Elso telefonszam -->
+        <telefonszam>
+            <telefonszamId>1</telefonszamId>
+            <sportoloId>1</sportoloId>
+            <telefonszam>+36301234567</telefonszam>
+        </telefonszam>
+
+        <!-- Masodik telefonszam -->
+        <telefonszam>
+            <telefonszamId>2</telefonszamId>
+            <sportoloId>2</sportoloId>
+            <telefonszam>+36307654321</telefonszam>
+        </telefonszam>
+    </telefonszamok>
+
+    <!-- 3. TAGSAGI KARTYAK -->
+    <tagsagiKartyak>
+        <!-- Elso tagsagi kartya -->
+        <tagsagiKartya>
+            <kartyaId>1</kartyaId>
+            <kibocsatasDatuma>2025-01-10</kibocsatasDatuma>
+            <lejaratDatuma>2027-01-10</lejaratDatuma>
+            <statusz>aktiv</statusz>
+            <sportoloId>1</sportoloId>
+        </tagsagiKartya>
+
+        <!-- Masodik tagsagi kartya -->
+        <tagsagiKartya>
+            <kartyaId>2</kartyaId>
+            <kibocsatasDatuma>2025-02-15</kibocsatasDatuma>
+            <lejaratDatuma>2027-02-15</lejaratDatuma>
+            <statusz>aktiv</statusz>
+            <sportoloId>2</sportoloId>
+        </tagsagiKartya>
+    </tagsagiKartyak>
+
+    <!-- 4. EDZOK -->
+    <edzok>
+        <!-- Elso edzo adatai -->
+        <edzo>
+            <edzoId>1</edzoId>
+            <vezeteknev>Barta</vezeteknev>
+            <keresztnev>Evelin</keresztnev>
+            <email>evelin@example.com</email>
+            <telefonszam>+36301112222</telefonszam>
+            <vegzettseg>Sportedzo</vegzettseg>
+        </edzo>
+
+        <!-- Masodik edzo adatai -->
+        <edzo>
+            <edzoId>2</edzoId>
+            <vezeteknev>Kiss</vezeteknev>
+            <keresztnev>Adam</keresztnev>
+            <email>adam@example.com</email>
+            <telefonszam>+36303334444</telefonszam>
+            <vegzettseg>Testnevelo</vegzettseg>
+        </edzo>
+    </edzok>
+
+    <!-- 5. CSAPATOK -->
+    <csapatok>
+        <!-- Elso csapat adatai -->
+        <csapat>
+            <csapatId>1</csapatId>
+            <csapatNeve>U18</csapatNeve>
+            <sportag>Labdarugas</sportag>
+            <korosztaly>U18</korosztaly>
+            <letrehozasDatuma>2020-09-01</letrehozasDatuma>
+            <edzoId>1</edzoId>
+        </csapat>
+
+        <!-- Masodik csapat adatai -->
+        <csapat>
+            <csapatId>2</csapatId>
+            <csapatNeve>U16</csapatNeve>
+            <sportag>Labdarugas</sportag>
+            <korosztaly>U16</korosztaly>
+            <letrehozasDatuma>2021-09-01</letrehozasDatuma>
+            <edzoId>2</edzoId>
+        </csapat>
+    </csapatok>
+
+    <!-- 6. CSAPATTAGSAGOK -->
+    <csapattagsagok>
+        <!-- Elso csapattagsag -->
+        <csapattagsag>
+            <csapattagsagId>1</csapattagsagId>
+            <sportoloId>1</sportoloId>
+            <csapatId>1</csapatId>
+            <belepesDatuma>2024-09-01</belepesDatuma>
+            <mezszam>10</mezszam>
+            <statusz>aktiv</statusz>
+        </csapattagsag>
+
+        <!-- Masodik csapattagsag -->
+        <csapattagsag>
+            <csapattagsagId>2</csapattagsagId>
+            <sportoloId>2</sportoloId>
+            <csapatId>2</csapatId>
+            <belepesDatuma>2024-09-05</belepesDatuma>
+            <kilepesDatuma>2025-06-30</kilepesDatuma>
+            <mezszam>8</mezszam>
+            <statusz>inaktiv</statusz>
+        </csapattagsag>
+    </csapattagsagok>
+
+    <!-- 7. EDZESEK -->
+    <edzesek>
+        <!-- Elso edzes adatai -->
+        <edzes>
+            <edzesId>1</edzesId>
+            <csapatId>1</csapatId>
+            <edzesDatuma>2026-11-25</edzesDatuma>
+            <kezdesiIdo>17:30:00</kezdesiIdo>
+            <helyszin>Miskolc Sportpalya</helyszin>
+            <edzesTipusa>Technikai edzes</edzesTipusa>
+        </edzes>
+
+        <!-- Masodik edzes adatai -->
+        <edzes>
+            <edzesId>2</edzesId>
+            <csapatId>2</csapatId>
+            <edzesDatuma>2026-11-26</edzesDatuma>
+            <kezdesiIdo>18:00:00</kezdesiIdo>
+            <helyszin>Miskolc Sportpalya</helyszin>
+            <edzesTipusa>Allokepessegi edzes</edzesTipusa>
+        </edzes>
+    </edzesek>
+
+    <!-- 8. VERSENYEK -->
+    <versenyek>
+        <!-- Elso verseny adatai -->
+        <verseny>
+            <versenyId>1</versenyId>
+            <versenyNeve>Varosi kupa</versenyNeve>
+            <sportag>Labdarugas</sportag>
+            <versenyDatuma>2026-11-20</versenyDatuma>
+            <helyszin>Miskolc</helyszin>
+            <szervezo>Varosi Sportegyesulet</szervezo>
+        </verseny>
+
+        <!-- Masodik verseny adatai -->
+        <verseny>
+            <versenyId>2</versenyId>
+            <versenyNeve>Oszi bajnoksag</versenyNeve>
+            <sportag>Labdarugas</sportag>
+            <versenyDatuma>2026-11-28</versenyDatuma>
+            <helyszin>Eger</helyszin>
+            <szervezo>Megyei Sportszovetseg</szervezo>
+        </verseny>
+    </versenyek>
+
+    <!-- 9. NEVEZESEK -->
+    <nevezesek>
+        <!-- Elso versenynevezes -->
+        <nevezes>
+            <nevezesId>1</nevezesId>
+            <sportoloId>1</sportoloId>
+            <versenyId>1</versenyId>
+            <nevezesDatuma>2026-11-01</nevezesDatuma>
+            <eredmeny>Gyozelem</eredmeny>
+            <helyezes>1</helyezes>
+        </nevezes>
+
+        <!-- Masodik versenynevezes -->
+        <nevezes>
+            <nevezesId>2</nevezesId>
+            <sportoloId>2</sportoloId>
+            <versenyId>2</versenyId>
+            <nevezesDatuma>2026-11-02</nevezesDatuma>
+            <eredmeny>Dontetlen</eredmeny>
+            <helyezes>2</helyezes>
+        </nevezes>
+    </nevezesek>
+
+</sportegyesulet>

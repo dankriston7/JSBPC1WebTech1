@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- SAJAT EGYSZERU TIPUSOK -->
+    <xs:simpleType name="AzonositoTipus">
+        <xs:restriction base="xs:positiveInteger"/>
+    </xs:simpleType>
+
+    <xs:simpleType name="NemUresSzovegTipus">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="1"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="EmailTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="TelefonszamErtekTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="\+?[0-9]{8,15}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="IranyitoszamTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[0-9]{4}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="StatuszTipus">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="aktiv"/>
+            <xs:enumeration value="inaktiv"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+
+    <!-- SAJAT KOMPLEX TIPUSOK -->
+
+    <!-- SPORTOLO komplex tipus: alapadatok es osszetett lakcim mezoi -->
+    <xs:complexType name="SportoloTipus">
+        <xs:sequence>
+            <xs:element name="sportoloId" type="AzonositoTipus"/>
+            <xs:element name="vezeteknev" type="NemUresSzovegTipus"/>
+            <xs:element name="keresztnev" type="NemUresSzovegTipus"/>
+            <xs:element name="szuletesiDatum" type="xs:date"/>
+            <xs:element name="email" type="EmailTipus"/>
+            <xs:element name="iranyitoszam" type="IranyitoszamTipus"/>
+            <xs:element name="telepules" type="NemUresSzovegTipus"/>
+            <xs:element name="utca" type="NemUresSzovegTipus"/>
+            <xs:element name="hazszam" type="NemUresSzovegTipus"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- TELEFONSZAM komplex tipus: a tobb erteku telefonszam kulon rekordban -->
+    <xs:complexType name="TelefonszamAdatTipus">
+        <xs:sequence>
+            <xs:element name="telefonszamId" type="AzonositoTipus"/>
+            <xs:element name="sportoloId" type="AzonositoTipus"/>
+            <xs:element name="telefonszam" type="TelefonszamErtekTipus"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- TAGSAGI KARTYA komplex tipus: egy sportolohoz egy kartya tartozik -->
+    <xs:complexType name="TagsagiKartyaTipus">
+        <xs:sequence>
+            <xs:element name="kartyaId" type="AzonositoTipus"/>
+            <xs:element name="kibocsatasDatuma" type="xs:date"/>
+            <xs:element name="lejaratDatuma" type="xs:date"/>
+            <xs:element name="statusz" type="StatuszTipus"/>
+            <xs:element name="sportoloId" type="AzonositoTipus"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- EDZO komplex tipus -->
+    <xs:complexType name="EdzoTipus">
+        <xs:sequence>
+            <xs:element name="edzoId" type="AzonositoTipus"/>
+            <xs:element name="vezeteknev" type="NemUresSzovegTipus"/>
+            <xs:element name="keresztnev" type="NemUresSzovegTipus"/>
+            <xs:element name="email" type="EmailTipus"/>
+            <xs:element name="telefonszam" type="TelefonszamErtekTipus"/>
+            <xs:element name="vegzettseg" type="NemUresSzovegTipus"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- CSAPAT komplex tipus -->
+    <xs:complexType name="CsapatTipus">
+        <xs:sequence>
+            <xs:element name="csapatId" type="AzonositoTipus"/>
+            <xs:element name="csapatNeve" type="NemUresSzovegTipus"/>
+            <xs:element name="sportag" type="NemUresSzovegTipus"/>
+            <xs:element name="korosztaly" type="NemUresSzovegTipus"/>
+            <xs:element name="letrehozasDatuma" type="xs:date"/>
+            <xs:element name="edzoId" type="AzonositoTipus"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- CSAPATTAGSAG komplex tipus: az M:N kapcsolat sajat attributumai -->
+    <xs:complexType name="CsapattagsagTipus">
+        <xs:sequence>
+            <xs:element name="csapattagsagId" type="AzonositoTipus"/>
+            <xs:element name="sportoloId" type="AzonositoTipus"/>
+            <xs:element name="csapatId" type="AzonositoTipus"/>
+            <xs:element name="belepesDatuma" type="xs:date"/>
+            <xs:element name="kilepesDatuma" type="xs:date" minOccurs="0"/>
+            <xs:element name="mezszam" type="AzonositoTipus"/>
+            <xs:element name="statusz" type="StatuszTipus"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- EDZES komplex tipus -->
+    <xs:complexType name="EdzesTipus">
+        <xs:sequence>
+            <xs:element name="edzesId" type="AzonositoTipus"/>
+            <xs:element name="csapatId" type="AzonositoTipus"/>
+            <xs:element name="edzesDatuma" type="xs:date"/>
+            <xs:element name="kezdesiIdo" type="xs:time"/>
+            <xs:element name="helyszin" type="NemUresSzovegTipus"/>
+            <xs:element name="edzesTipusa" type="NemUresSzovegTipus"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- VERSENY komplex tipus -->
+    <xs:complexType name="VersenyTipus">
+        <xs:sequence>
+            <xs:element name="versenyId" type="AzonositoTipus"/>
+            <xs:element name="versenyNeve" type="NemUresSzovegTipus"/>
+            <xs:element name="sportag" type="NemUresSzovegTipus"/>
+            <xs:element name="versenyDatuma" type="xs:date"/>
+            <xs:element name="helyszin" type="NemUresSzovegTipus"/>
+            <xs:element name="szervezo" type="NemUresSzovegTipus"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- NEVEZES komplex tipus: sportolo es verseny M:N kapcsolata -->
+    <xs:complexType name="NevezesTipus">
+        <xs:sequence>
+            <xs:element name="nevezesId" type="AzonositoTipus"/>
+            <xs:element name="sportoloId" type="AzonositoTipus"/>
+            <xs:element name="versenyId" type="AzonositoTipus"/>
+            <xs:element name="nevezesDatuma" type="xs:date"/>
+            <xs:element name="eredmeny" type="NemUresSzovegTipus"/>
+            <xs:element name="helyezes" type="AzonositoTipus" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+
+    <!-- GLOBALIS ELEMEK: ref hivatkozasok celpontjai -->
+    <xs:element name="sportolo" type="SportoloTipus"/>
+    <xs:element name="telefonszam" type="TelefonszamAdatTipus"/>
+    <xs:element name="tagsagiKartya" type="TagsagiKartyaTipus"/>
+    <xs:element name="edzo" type="EdzoTipus"/>
+    <xs:element name="csapat" type="CsapatTipus"/>
+    <xs:element name="csapattagsag" type="CsapattagsagTipus"/>
+    <xs:element name="edzes" type="EdzesTipus"/>
+    <xs:element name="verseny" type="VersenyTipus"/>
+    <xs:element name="nevezes" type="NevezesTipus"/>
+
+
+    <!-- GYOKERELEM ES ISMETLODO ADATCSOPORTOK -->
+    <xs:element name="sportegyesulet">
+        <xs:complexType>
+            <xs:sequence>
+
+                <!-- SPORTOLOK: legalabb ket pelda -->
+                <xs:element name="sportolok">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element ref="sportolo" minOccurs="2" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <!-- TELEFONSZAMOK: legalabb ket pelda -->
+                <xs:element name="telefonszamok">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element ref="telefonszam" minOccurs="2" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <!-- TAGSAGI KARTYAK: legalabb ket pelda -->
+                <xs:element name="tagsagiKartyak">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element ref="tagsagiKartya" minOccurs="2" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <!-- EDZOK: legalabb ket pelda -->
+                <xs:element name="edzok">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element ref="edzo" minOccurs="2" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <!-- CSAPATOK: legalabb ket pelda -->
+                <xs:element name="csapatok">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element ref="csapat" minOccurs="2" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <!-- CSAPATTAGSAGOK: legalabb ket pelda -->
+                <xs:element name="csapattagsagok">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element ref="csapattagsag" minOccurs="2" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <!-- EDZESEK: legalabb ket pelda -->
+                <xs:element name="edzesek">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element ref="edzes" minOccurs="2" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <!-- VERSENYEK: legalabb ket pelda -->
+                <xs:element name="versenyek">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element ref="verseny" minOccurs="2" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <!-- NEVEZESEK: legalabb ket pelda -->
+                <xs:element name="nevezesek">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element ref="nevezes" minOccurs="2" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+            </xs:sequence>
+        </xs:complexType>
+
+
+        <!-- ELSODLEGES KULCSOK (PK) -->
+
+        <xs:key name="sportoloKey">
+            <xs:selector xpath="sportolok/sportolo"/>
+            <xs:field xpath="sportoloId"/>
+        </xs:key>
+
+        <xs:key name="telefonszamKey">
+            <xs:selector xpath="telefonszamok/telefonszam"/>
+            <xs:field xpath="telefonszamId"/>
+        </xs:key>
+
+        <xs:key name="kartyaKey">
+            <xs:selector xpath="tagsagiKartyak/tagsagiKartya"/>
+            <xs:field xpath="kartyaId"/>
+        </xs:key>
+
+        <xs:key name="edzoKey">
+            <xs:selector xpath="edzok/edzo"/>
+            <xs:field xpath="edzoId"/>
+        </xs:key>
+
+        <xs:key name="csapatKey">
+            <xs:selector xpath="csapatok/csapat"/>
+            <xs:field xpath="csapatId"/>
+        </xs:key>
+
+        <xs:key name="csapattagsagKey">
+            <xs:selector xpath="csapattagsagok/csapattagsag"/>
+            <xs:field xpath="csapattagsagId"/>
+        </xs:key>
+
+        <xs:key name="edzesKey">
+            <xs:selector xpath="edzesek/edzes"/>
+            <xs:field xpath="edzesId"/>
+        </xs:key>
+
+        <xs:key name="versenyKey">
+            <xs:selector xpath="versenyek/verseny"/>
+            <xs:field xpath="versenyId"/>
+        </xs:key>
+
+        <xs:key name="nevezesKey">
+            <xs:selector xpath="nevezesek/nevezes"/>
+            <xs:field xpath="nevezesId"/>
+        </xs:key>
+
+
+        <!-- 1:1 kapcsolat: egy sportolohoz legfeljebb egy kartya -->
+        <xs:unique name="egyKartyaEgySportolohoz">
+            <xs:selector xpath="tagsagiKartyak/tagsagiKartya"/>
+            <xs:field xpath="sportoloId"/>
+        </xs:unique>
+
+
+        <!-- IDEGEN KULCSOK (FK) -->
+
+        <xs:keyref name="telefonSportoloRef" refer="sportoloKey">
+            <xs:selector xpath="telefonszamok/telefonszam"/>
+            <xs:field xpath="sportoloId"/>
+        </xs:keyref>
+
+        <xs:keyref name="kartyaSportoloRef" refer="sportoloKey">
+            <xs:selector xpath="tagsagiKartyak/tagsagiKartya"/>
+            <xs:field xpath="sportoloId"/>
+        </xs:keyref>
+
+        <xs:keyref name="csapatEdzoRef" refer="edzoKey">
+            <xs:selector xpath="csapatok/csapat"/>
+            <xs:field xpath="edzoId"/>
+        </xs:keyref>
+
+        <xs:keyref name="tagsagSportoloRef" refer="sportoloKey">
+            <xs:selector xpath="csapattagsagok/csapattagsag"/>
+            <xs:field xpath="sportoloId"/>
+        </xs:keyref>
+
+        <xs:keyref name="tagsagCsapatRef" refer="csapatKey">
+            <xs:selector xpath="csapattagsagok/csapattagsag"/>
+            <xs:field xpath="csapatId"/>
+        </xs:keyref>
+
+        <xs:keyref name="edzesCsapatRef" refer="csapatKey">
+            <xs:selector xpath="edzesek/edzes"/>
+            <xs:field xpath="csapatId"/>
+        </xs:keyref>
+
+        <xs:keyref name="nevezesSportoloRef" refer="sportoloKey">
+            <xs:selector xpath="nevezesek/nevezes"/>
+            <xs:field xpath="sportoloId"/>
+        </xs:keyref>
+
+        <xs:keyref name="nevezesVersenyRef" refer="versenyKey">
+            <xs:selector xpath="nevezesek/nevezes"/>
+            <xs:field xpath="versenyId"/>
+        </xs:keyref>
+
+    </xs:element>
+</xs:schema>
